@@ -1,2 +1,3 @@
 Name: Md Faizan Khan
 City: New Delhi
+Skills: Python, SQL
